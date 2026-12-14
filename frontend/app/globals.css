@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #dc9f38;
+  --color-primary-dark: #a96f0a;
+  --color-background-custom: #fefeff;
+}
+
+body {
+  background-color: #fefeff;
+  color: #111111;
+}
+
+.foritus-bg {
+  background-color: #fefeff;
+  background-image:
+    radial-gradient(circle at 8% 8%, rgba(220, 159, 56, 0.05) 0%, transparent 42%),
+    radial-gradient(circle at 92% 92%, rgba(220, 159, 56, 0.05) 0%, transparent 42%);
+}
